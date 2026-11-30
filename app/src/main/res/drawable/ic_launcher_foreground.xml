@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- The play mark stays inside the adaptive icon's 66dp safe zone. -->
+    <path android:fillColor="#64E0C8"
+        android:pathData="M42,31L78,51Q82,54 78,57L42,77Q38,79 38,74L38,34Q38,29 42,31Z" />
+</vector>
