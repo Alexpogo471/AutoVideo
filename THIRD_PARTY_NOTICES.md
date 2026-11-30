@@ -1,5 +1,7 @@
 # Third-party components
 
+The [Apache License 2.0](LICENSE) covers AutoVideo Public's original code. The components below are subject to their own terms.
+
 ## Unofficial legacy Android Auto SDK
 
 The car screen uses the `com.google.android.apps.auto.sdk` interfaces of an unofficial legacy projection bridge. A compatible AAR is required at build time. The expected local path is `app/libs/aauto.aar`; set `-PautoVideoProjectionAar=<absolute path>` to use an authorized copy outside the checkout.
